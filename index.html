@@ -1,0 +1,356 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>okno — developer</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --bg: #090b12;
+  --panel: #10131d;
+  --border: #242a3a;
+  --text: #e6edf7;
+  --muted: #8b95a9;
+  --cyan: #45d6f5;
+  --purple: #a855f7;
+  --green: #67e8a5;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, sans-serif;
+  line-height: 1.7;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 80% 0%, #57218a22, transparent 40%),
+    radial-gradient(ellipse at 0% 40%, #007d9220, transparent 35%);
+  z-index: -1;
+}
+
+.container {
+  width: min(1050px, 92%);
+  margin: auto;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 0;
+  border-bottom: 1px solid var(--border);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 13px;
+}
+
+.logo { color: var(--cyan); font-weight: 700; }
+nav a { color: var(--muted); text-decoration: none; margin-left: 20px; }
+nav a:hover { color: var(--cyan); }
+
+.hero {
+  margin-top: 40px;
+  padding: 65px 40px;
+  background: linear-gradient(120deg, #121522, #160d25);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::after {
+  content: "SYS // DEV";
+  position: absolute;
+  right: 35px;
+  top: 40px;
+  font-family: "JetBrains Mono", monospace;
+  color: #a855f744;
+  font-size: 40px;
+  font-weight: 700;
+}
+
+.terminal {
+  color: var(--cyan);
+  font: 13px "JetBrains Mono", monospace;
+  margin-bottom: 18px;
+}
+
+h1 {
+  font-size: clamp(42px, 7vw, 76px);
+  line-height: 1.05;
+  letter-spacing: -3px;
+  margin: 0;
+}
+
+h1 span {
+  color: var(--cyan);
+}
+
+.hero p {
+  color: var(--muted);
+  max-width: 600px;
+  margin-top: 22px;
+}
+
+.buttons { margin-top: 30px; display: flex; gap: 12px; flex-wrap: wrap; }
+
+.button {
+  display: inline-block;
+  padding: 10px 18px;
+  border: 1px solid var(--border);
+  color: var(--text);
+  border-radius: 7px;
+  text-decoration: none;
+  font: 13px "JetBrains Mono", monospace;
+  transition: .2s;
+}
+
+.button.primary {
+  background: #10232b;
+  border-color: var(--cyan);
+  color: var(--cyan);
+}
+
+.button:hover { transform: translateY(-2px); border-color: var(--purple); }
+
+.section { padding: 55px 0; border-bottom: 1px solid var(--border); }
+
+.section-title {
+  font: 700 17px "JetBrains Mono", monospace;
+  margin-bottom: 25px;
+}
+
+.section-title span { color: var(--purple); }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.card {
+  padding: 24px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  transition: .2s;
+}
+
+.card:hover { border-color: #7842ad; transform: translateY(-3px); }
+
+.card h3 { margin: 0 0 8px; }
+.card p { color: var(--muted); font-size: 14px; }
+
+.tag {
+  display: inline-block;
+  margin: 4px 4px 4px 0;
+  padding: 3px 8px;
+  background: #1b2030;
+  border-radius: 4px;
+  color: var(--cyan);
+  font: 11px "JetBrains Mono", monospace;
+}
+
+.status {
+  font: 11px "JetBrains Mono", monospace;
+  color: var(--green);
+}
+
+.status::before { content: "● "; }
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill {
+  padding: 12px 16px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  font: 13px "JetBrains Mono", monospace;
+}
+
+.skill:hover { border-color: var(--cyan); }
+
+footer {
+  padding: 30px 0;
+  color: var(--muted);
+  font: 12px "JetBrains Mono", monospace;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+@media (max-width: 650px) {
+  .grid { grid-template-columns: 1fr; }
+  .hero { padding: 40px 24px; }
+  nav a { margin-left: 8px; }
+  nav { font-size: 11px; }
+  .hero::after { display: none; }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<nav>
+  <div class="logo">okno@dev:~$</div>
+  <div>
+    <a href="#projects">WORK</a>
+    <a href="#stack">STACK</a>
+    <a href="#about">ABOUT</a>
+    <a href="https://github.com/RozbitiWindow">GITHUB</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="terminal">[ 00 // INITIALIZING DEVELOPER PROFILE ]</div>
+  <h1>I'm <span>okno.</span></h1>
+  <h2 style="font-weight:500;color:#aab4c8">
+    I learn by building things.
+  </h2>
+  <p>
+    Beginner developer exploring software, game development,
+    Linux and systems. Building projects, breaking things,
+    fixing them, and learning how everything works.
+  </p>
+
+  <div class="buttons">
+    <a class="button primary" href="#projects">Explore projects ↘</a>
+    <a class="button" href="https://github.com/RozbitiWindow">GitHub ↗</a>
+  </div>
+</header>
+
+<section class="section" id="about">
+  <div class="section-title"><span>01 //</span> WHOAMI</div>
+  <div class="card">
+    <div class="terminal">okno@workspace:~$ whoami</div>
+    <h3>Student · Developer in progress</h3>
+    <p>
+      Currently learning C# and Unity while experimenting with
+      programming, self-hosting, Linux and new technologies.
+      Most of my projects start with a simple question:
+      "Can I build this myself?"
+    </p>
+    <span class="tag">Learning by doing</span>
+    <span class="tag">Czechia</span>
+    <span class="tag">Self-hosted</span>
+  </div>
+</section>
+
+<section class="section" id="projects">
+  <div class="section-title"><span>02 //</span> PROJECTS</div>
+  <div class="grid">
+
+    <div class="card">
+      <div class="status">ACTIVE DEVELOPMENT</div>
+      <h3>PhysicalDash</h3>
+      <p>
+        A Geometry Dash-inspired game made with Unity.
+        Rhythm gameplay, restarts and custom levels.
+      </p>
+      <span class="tag">Unity 6</span>
+      <span class="tag">C#</span>
+      <span class="tag">WebGL</span>
+      <p><a class="button" href="https://gd-unstable.brokenokno.eu">PLAY ↗</a></p>
+    </div>
+
+    <div class="card">
+      <div class="status">AVAILABLE</div>
+      <h3>DevToolbox</h3>
+      <p>
+        A developer toolbox with utilities for Git, Docker,
+        HTTP requests, networking and more.
+      </p>
+      <span class="tag">Unity</span>
+      <span class="tag">C#</span>
+      <span class="tag">Tools</span>
+      <p><a class="button" href="https://dtb.brokenokno.eu">OPEN ↗</a></p>
+    </div>
+
+    <div class="card">
+      <div class="status">PERSONAL PROJECT</div>
+      <h3>FlightWatcher</h3>
+      <p>
+        Self-hosted flight price tracking application
+        built for a small group of friends.
+      </p>
+      <span class="tag">Node.js</span>
+      <span class="tag">SQLite</span>
+      <span class="tag">Docker</span>
+    </div>
+
+    <div class="card">
+      <div class="status">CLI TOOL</div>
+      <h3>TThop</h3>
+      <p>
+        Lightweight Linux system monitor for CPU, memory
+        and running processes.
+      </p>
+      <span class="tag">C#</span>
+      <span class="tag">Linux</span>
+      <span class="tag">CLI</span>
+    </div>
+
+  </div>
+</section>
+
+<section class="section" id="stack">
+  <div class="section-title"><span>03 //</span> TECHNOLOGIES</div>
+  <div class="list">
+    <div class="skill">C#</div>
+    <div class="skill">Unity</div>
+    <div class="skill">Python</div>
+    <div class="skill">JavaScript</div>
+    <div class="skill">Rust — learning</div>
+    <div class="skill">Linux</div>
+    <div class="skill">Git</div>
+    <div class="skill">Docker</div>
+    <div class="skill">SQL</div>
+    <div class="skill">Networking</div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-title"><span>04 //</span> HOMELAB</div>
+  <div class="card">
+    <div class="terminal">okno@server:~$ docker ps</div>
+    <h3>Self-hosted infrastructure.</h3>
+    <p>
+      An Ubuntu server running my own services,
+      applications and experiments. Learning Linux
+      administration, networking, containers, backups
+      and monitoring by maintaining my own infrastructure.
+    </p>
+    <span class="tag">Ubuntu Server</span>
+    <span class="tag">Docker</span>
+    <span class="tag">WireGuard</span>
+    <span class="tag">Nginx</span>
+    <span class="tag">Monitoring</span>
+  </div>
+</section>
+
+<footer>
+  <div>EOF // okno@github</div>
+  <div>Built with HTML + CSS · Hosted on GitHub Pages</div>
+</footer>
+
+</div>
+</body>
+</html>
