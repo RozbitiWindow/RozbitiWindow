@@ -1,15 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1b4f72,100:45d6f5&height=220&section=header&text=Okno&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=IT%20Student%20%C2%B7%20Unity%20Developer&descAlignY=58&descSize=20" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:6d28d9,100:ec4899&height=220&section=header&text=Okno&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=IT%20Student%20%C2%B7%20Unity%20Developer&descAlignY=58&descSize=20" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=45D6F5&center=true&vCenter=true&width=700&lines=Making+games+in+Unity+%26+C%23;Scripting+in+Python+%26+JavaScript;Tinkering+with+Linux+%26+self-hosting;Building+things+(and+breaking+them)" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=F472B6&center=true&vCenter=true&width=700&lines=Making+games+in+Unity+%26+C%23;Scripting+in+Python+%26+JavaScript;Tinkering+with+Linux+%26+self-hosting;Building+things+(and+breaking+them)" />
 
 <br>
 
-<img src="https://img.shields.io/badge/Czechia-11111B?style=for-the-badge&logo=googlemaps&logoColor=45D6F5" />
-<img src="https://img.shields.io/badge/Unity-11111B?style=for-the-badge&logo=unity&logoColor=white" />
-<img src="https://img.shields.io/badge/C%23-11111B?style=for-the-badge&logo=csharp&logoColor=9B4F96" />
-<img src="https://img.shields.io/badge/Linux-11111B?style=for-the-badge&logo=linux&logoColor=FCC624" />
+<img src="https://img.shields.io/badge/Czechia-0d1117?style=for-the-badge&logo=googlemaps&logoColor=F472B6" />
+<img src="https://img.shields.io/badge/Unity-0d1117?style=for-the-badge&logo=unity&logoColor=C084FC" />
+<img src="https://img.shields.io/badge/C%23-0d1117?style=for-the-badge&logo=csharp&logoColor=F472B6" />
+<img src="https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=C084FC" />
 
 </div>
 
@@ -95,17 +95,13 @@ Small command-line tools and self-hosted infrastructure.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=RozbitiWindow&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RozbitiWindow&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=RozbitiWindow&show_icons=true&hide_border=true&bg_color=0d1117&title_color=C084FC&icon_color=F472B6&text_color=C9D1D9" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RozbitiWindow&layout=compact&hide_border=true&bg_color=0d1117&title_color=C084FC&text_color=C9D1D9" height="165" />
 
 <br>
 
-<img src="https://streak-stats.demolab.com?user=RozbitiWindow&theme=tokyonight&hide_border=true&background=0d1117" />
+<img src="https://streak-stats.demolab.com?user=RozbitiWindow&hide_border=true&background=0d1117&ring=F472B6&fire=C084FC&currStreakNum=F472B6&sideNums=C084FC&currStreakLabel=F472B6&sideLabels=C084FC&dates=9CA3AF" />
 
-<br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=RozbitiWindow&theme=tokyo-night&hide_border=true&area=true&bg_color=0d1117" width="100%" />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:45d6f5,50:1b4f72,100:0d1117&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ec4899,55:6d28d9,100:0d1117&height=120&section=footer" width="100%" />
 
 </div>
